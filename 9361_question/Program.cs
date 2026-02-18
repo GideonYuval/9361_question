@@ -86,12 +86,13 @@ namespace _9361_question
             this.q = new Queue<Patient>();
         }
 
-        //update the patient with id to new priority, and insert correctly to the Q
-        public void Update(int id, int pri) //סעיף ב
+
+        public void PriorityInsert(Patient p) //סעיף א
         {
 
         }
-        public void PriorityInsert(Patient p) //סעיף א
+
+        public void Update(int id, int pri) //סעיף ב
         {
 
         }
